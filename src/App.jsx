@@ -2,19 +2,19 @@ import { motion } from "framer-motion";
 import "./App.css";
 
 const praktikList = [
-  { title: "Praktik 1", url: "https://stefenwaruwu.github.io/my-app/" },
-  { title: "Praktik 2", url: "https://stefenwaruwu.github.io/praktik-2/" },
-  { title: "Praktik 3", url: "https://stefenwaruwu.github.io/praktik-3/" },
-  { title: "Praktik 4", url: "https://stefenwaruwu.github.io/praktik-4/" },
-  { title: "Praktik 5", url: "https://stefenwaruwu.github.io/praktik-5/" },
-  { title: "Praktik 6", url: "https://stefenwaruwu.github.io/praktik-6/" },
-  { title: "Praktik 7", url: "https://stefenwaruwu.github.io/praktik-7/" },
-  { title: "Praktik 8", url: "https://stefenwaruwu.github.io/praktik-8/" },
-  { title: "Praktik 9", url: "https://stefenwaruwu.github.io/praktik-9/" },
-  { title: "Praktik 10", url: "https://stefenwaruwu.github.io/praktik-10/" },
-  { title: "Praktik 11", url: "https://stefenwaruwu.github.io/praktik-11/" },
-  { title: "Praktik 12", url: "https://stefenwaruwu.github.io/praktik-12/" },
-  { title: "Praktik 13", url: "https://stefenwaruwu.github.io/praktik-13/" },
+  { title: "Praktik 1", url: "https://yosephchristiann.github.io/praktik-1/" },
+  { title: "Praktik 2", url: "https://yosephchristiann.github.io/praktik-2/" },
+  { title: "Praktik 3", url: "https://yosephchristiann.github.io/praktik-3/" },
+  { title: "Praktik 4", url: "https://yosephchristiann.github.io/praktik-4/" },
+  { title: "Praktik 5", url: "https://yosephchristiann.github.io/praktik-5/" },
+  { title: "Praktik 6", url: "https://yosephchristiann.github.io/praktik-6/" },
+  { title: "Praktik 7", url: "https://yosephchristiann.github.io/praktik-7/" },
+  { title: "Praktik 8", url: "https://yosephchristiann.github.io/praktik-8/" },
+  { title: "Praktik 9", url: "https://yosephchristiann.github.io/praktik-9/" },
+  { title: "Praktik 10", url: "https://yosephchristiann.github.io/praktik-10/" },
+  { title: "Praktik 11", url: "https://yosephchristiann.github.io/praktik-11/" },
+  { title: "Praktik 12", url: "https://yosephchristiann.github.io/praktik-12/" },
+  { title: "Praktik 13", url: "https://yosephchristiann.github.io/praktik-13/" },
   { title: "Praktik 14", url: "https://praktikum-14.vercel.app/" }
 
 ];
@@ -28,7 +28,7 @@ export default function App() {
         className="app-header"
       >
         <h1>Praktikum Pengembangan Web Modern</h1>
-        <p>Stefen Agus Waruwu – 4233550029</p>
+        <p>Yoseph Christian Sitanggang – 4233550015</p>
       </motion.div>
 
       <div className="card-grid">
